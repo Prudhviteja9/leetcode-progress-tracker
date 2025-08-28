@@ -1,0 +1,54 @@
+# data/sample_submissions.csv
+date,problem,status,difficulty,tags
+2025-06-01,Two Sum,Accepted,Easy,Array;Hash Table
+2025-06-02,Valid Anagram,Accepted,Easy,Hash Table;String
+2025-06-02,Valid Anagram,Wrong Answer,Easy,Hash Table;String
+2025-06-03,Best Time to Buy and Sell Stock,Accepted,Easy,Array;DP
+2025-06-04,Valid Parentheses,Wrong Answer,Easy,Stack;String
+2025-06-04,Valid Parentheses,Accepted,Easy,Stack;String
+2025-06-05,Merge Two Sorted Lists,Accepted,Easy,Linked List;Two Pointers
+2025-06-07,Binary Search,Accepted,Easy,Binary Search;Array
+2025-06-08,Contains Duplicate,Accepted,Easy,Array;Hash Table
+2025-06-10,Product of Array Except Self,Accepted,Medium,Array;Prefix Sum
+2025-06-11,3Sum,Wrong Answer,Medium,Two Pointers;Array
+2025-06-12,3Sum,Accepted,Medium,Two Pointers;Array
+2025-06-13,Group Anagrams,Accepted,Medium,Hash Table;String
+2025-06-15,Maximum Subarray,Accepted,Medium,DP;Kadane
+2025-06-17,Insert Interval,Wrong Answer,Medium,Intervals
+2025-06-18,Insert Interval,Accepted,Medium,Intervals
+2025-06-20,Valid Sudoku,Accepted,Medium,Hash Table;Matrix
+2025-06-22,Min Stack,Accepted,Medium,Stack
+2025-06-24,Course Schedule,Wrong Answer,Medium,Graph;Topo Sort
+2025-06-25,Course Schedule,Accepted,Medium,Graph;Topo Sort
+2025-06-27,Number of Islands,Accepted,Medium,DFS;BFS
+2025-06-29,Rotting Oranges,Accepted,Medium,BFS;Matrix
+2025-07-01,Word Break,Wrong Answer,Medium,DP;String
+2025-07-02,Word Break,Accepted,Medium,DP;String
+2025-07-03,LRU Cache,Accepted,Medium,Design;Hash Table
+2025-07-04,Serialize and Deserialize Binary Tree,Wrong Answer,Hard,Tree;Design
+2025-07-05,Serialize and Deserialize Binary Tree,Accepted,Hard,Tree;Design
+2025-07-06,Median of Two Sorted Arrays,Wrong Answer,Hard,Binary Search;Array
+2025-07-09,Median of Two Sorted Arrays,Accepted,Hard,Binary Search;Array
+2025-07-10,Longest Consecutive Sequence,Accepted,Medium,Hash Table
+2025-07-12,Clone Graph,Accepted,Medium,Graph
+2025-07-14,Reorder List,Accepted,Medium,Linked List;Two Pointers
+2025-07-16,Longest Substring Without Repeating Characters,Accepted,Medium,Sliding Window;String
+2025-07-18,Minimum Window Substring,Wrong Answer,Hard,Sliding Window;String
+2025-07-19,Minimum Window Substring,Accepted,Hard,Sliding Window;String
+2025-07-21,Kth Largest Element in an Array,Accepted,Medium,Heap;Quickselect
+2025-07-23,Implement Trie (Prefix Tree),Accepted,Medium,Trie;Design
+2025-07-25,Word Ladder,Wrong Answer,Hard,BFS;Graph
+2025-07-26,Word Ladder,Accepted,Hard,BFS;Graph
+2025-07-28,Find Median from Data Stream,Accepted,Hard,Heap;Design
+2025-07-30,Combination Sum,Accepted,Medium,Backtracking
+2025-08-01,Subsets,Accepted,Medium,Backtracking
+2025-08-02,Permutations,Accepted,Medium,Backtracking
+2025-08-03,Coin Change,Wrong Answer,Medium,DP
+2025-08-04,Coin Change,Accepted,Medium,DP
+2025-08-06,House Robber,Accepted,Medium,DP
+2025-08-08,Odd Even Linked List,Accepted,Medium,Linked List
+2025-08-10,Pacific Atlantic Water Flow,Accepted,Medium,DFS;Matrix
+2025-08-12,Alien Dictionary,Wrong Answer,Hard,Graph;Topo Sort
+2025-08-13,Alien Dictionary,Accepted,Hard,Graph;Topo Sort
+2025-08-15,Regular Expression Matching,Wrong Answer,Hard,DP;String
+2025-08-17,Regular Expression Matching,Accepted,Hard,DP;String
